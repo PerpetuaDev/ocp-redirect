@@ -1,7 +1,12 @@
 {
-  "newSiteUrl": "https://your-new-ocp-website.com",
+  "newSiteUrl": "https://myocp.co",
+  "oldDomains": [
+    "myocp.com.au",
+    "myocp.co.nz"
+  ],
   "redirectMappings": {
     "/": "/",
+    "/book": "/book",
     "/about": "/about",
     "/events": "/events",
     "/contact": "/contact",
@@ -12,5 +17,5 @@
     "/sponsors": "/sponsors",
     "/team": "/team"
   },
-  "description": "Update newSiteUrl with your actual new OCP website URL. Add or modify redirectMappings as needed for your specific old URLs."
+  "description": "This service redirects myocp.com.au and myocp.co.nz URLs to myocp.co with the same path structure."
 }

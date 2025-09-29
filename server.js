@@ -3,22 +3,29 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // New OCP website URL
-const NEW_SITE_URL = 'https://your-new-ocp-website.com'; // Update this with your actual new site URL
+const NEW_SITE_URL = 'https://myocp.co';
 
 // Redirect mappings - map old paths to new paths
+// Most paths will redirect 1:1, but you can customize specific mappings here
 const redirectMappings = {
   '/': '/',
+  '/book': '/book',
   '/about': '/about',
   '/events': '/events',
   '/contact': '/contact',
   '/join': '/join',
-  '/resources': '/resources'
+  '/resources': '/resources',
+  '/news': '/news',
+  '/gallery': '/gallery',
+  '/sponsors': '/sponsors',
+  '/team': '/team'
   // Add more specific URL mappings as needed
 };
 
-// Middleware to log all requests
+// Middleware to log all requests with domain info
 app.use((req, res, next) => {
-  console.log(`${new Date().toISOString()} - ${req.method} ${req.url}`);
+  const host = req.get('Host') || 'unknown';
+  console.log(`${new Date().toISOString()} - ${host} - ${req.method} ${req.url}`);
   next();
 });
 
