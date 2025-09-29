@@ -1,0 +1,16 @@
+{
+  "newSiteUrl": "https://your-new-ocp-website.com",
+  "redirectMappings": {
+    "/": "/",
+    "/about": "/about",
+    "/events": "/events",
+    "/contact": "/contact",
+    "/join": "/join",
+    "/resources": "/resources",
+    "/news": "/news",
+    "/gallery": "/gallery",
+    "/sponsors": "/sponsors",
+    "/team": "/team"
+  },
+  "description": "Update newSiteUrl with your actual new OCP website URL. Add or modify redirectMappings as needed for your specific old URLs."
+}
